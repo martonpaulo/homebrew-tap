@@ -6,6 +6,7 @@
 - Code name: `homebrew-tap`
 - Slug: `homebrew-tap`
 - Identifier name: `tap`
+- Local folder: `~/proj/infra/homebrew-tap`, in the `infra` group ([workbench#2155](https://github.com/martonpaulo/workbench/issues/2155))
 - Benefit-first description: Install Marton Paulo's macOS apps, WindowHop and Leve, with one Homebrew command each, and remove each app and its settings with one more.
 - Repository: `martonpaulo/homebrew-tap` (public)
 - Public identifiers: tap `martonpaulo/tap` (from the repository name `homebrew-tap`); cask tokens `windowhop` and `leve`, each the app's lowercase slug and the file name `Casks/<slug>.rb`. Renaming any of them breaks every existing install command.
