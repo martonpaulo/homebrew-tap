@@ -2,3 +2,6 @@
 .scratch/
 .claude/settings.local.json
 .DS_Store
+
+# Python bytecode the checks write.
+__pycache__/
