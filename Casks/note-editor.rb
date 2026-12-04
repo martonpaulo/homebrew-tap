@@ -1,6 +1,6 @@
 cask "note-editor" do
-  version "0.1.0-beta.1"
-  sha256 "9bcbe7499b24a0cad6ecfd5dc9c6a332bd279f4ddcc4e7862691263876a817e4"
+  version "0.1.0-beta.2"
+  sha256 "af245369e3ec9220220c9f28080cee2e764aa37573f1c66c9998ab7c37151662"
 
   url "https://github.com/martonpaulo/ink-tools/releases/download/note-editor-v#{version}/Note-Editor-#{version}.zip"
   name "Note Editor"
