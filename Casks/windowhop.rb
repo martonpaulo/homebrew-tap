@@ -1,6 +1,6 @@
 cask "windowhop" do
-  version "2.6.0"
-  sha256 "8616abcfc661199bb1cb62b72cbbfb10406b8070d34a069e45b80dff1366a60b"
+  version "3.0.0"
+  sha256 "bb7bb0fee7990d8919b5c5809088bffa64be5a5da9181e8315e2cbd8cd249cce"
 
   url "https://github.com/martonpaulo/windowhop/releases/download/v#{version}/WindowHop-#{version}.dmg"
   name "WindowHop"
