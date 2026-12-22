@@ -1,6 +1,6 @@
 cask "leve" do
-  version "0.3.2"
-  sha256 "b15b81242f6987a22a699bde3e90330bcd9ac1bb64485bf299f1a443aaf99881"
+  version "0.4.0"
+  sha256 "bec1a54e53d42d95598b78034fd6972f810f3c956614839c6c671803d45b979c"
 
   url "https://github.com/martonpaulo/leve/releases/download/v#{version}/Leve-#{version}.dmg"
   name "Leve"
@@ -13,8 +13,7 @@ cask "leve" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
-  depends_on macos: :golden_gate
+  depends_on macos: :tahoe
 
   app "Leve.app"
 
