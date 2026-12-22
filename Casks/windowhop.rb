@@ -1,6 +1,6 @@
 cask "windowhop" do
-  version "3.0.0"
-  sha256 "bb7bb0fee7990d8919b5c5809088bffa64be5a5da9181e8315e2cbd8cd249cce"
+  version "3.1.0"
+  sha256 "f1274c8ffb80a1708709f81bb2a236682609976f7e3ded51b76057af31453a6f"
 
   url "https://github.com/martonpaulo/windowhop/releases/download/v#{version}/WindowHop-#{version}.dmg"
   name "WindowHop"
@@ -13,7 +13,6 @@ cask "windowhop" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :tahoe
 
   app "WindowHop.app"
