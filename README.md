@@ -11,7 +11,7 @@ Switch between windows, not just apps. A free, native macOS window switcher.
 brew install --cask martonpaulo/tap/windowhop
 ```
 
-Requires an Apple silicon Mac with macOS 26 or later. After installing, open WindowHop
+Requires a Mac with macOS 26 or later, on Apple silicon or Intel. After installing, open WindowHop
 from Applications and allow Accessibility when it asks.
 
 WindowHop updates itself (Sparkle), so `brew upgrade` is not needed; the cask is marked
@@ -30,7 +30,7 @@ Today's time and today's events at the edge of your attention, in the macOS menu
 brew install --cask martonpaulo/tap/leve
 ```
 
-Requires an Apple silicon Mac with macOS 27 or later. After installing, open Leve from
+Requires a Mac with macOS 26 or later, on Apple silicon or Intel. After installing, open Leve from
 Applications and allow Calendar access when it asks.
 
 Leve updates itself (Sparkle), so `brew upgrade` is not needed; the cask is marked

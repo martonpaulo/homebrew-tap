@@ -6,7 +6,7 @@ A Homebrew tap, `martonpaulo/tap`, that installs Marton Paulo's macOS apps with 
 
 ## Who it is for
 
-A person with an Apple silicon Mac who manages apps with Homebrew and wants WindowHop or Leve
+A person with a Mac who manages apps with Homebrew and wants WindowHop or Leve
 installed, and later removed, the same way as the rest of their apps.
 
 ## The job
@@ -40,7 +40,7 @@ For each cask, `brew style` and `brew audit --cask --online martonpaulo/tap/<slu
 - The repository is public: Homebrew clones it for every user who taps it.
 - A cask's `sha256` is the digest GitHub recorded for the published release asset, never a checksum
   of a local build.
-- Apple silicon only; each cask's minimum macOS follows its app's `LSMinimumSystemVersion`.
+- Apple silicon and Intel; each cask's minimum macOS follows its app's `LSMinimumSystemVersion`.
 
 ## Accepted evidence gaps
 
