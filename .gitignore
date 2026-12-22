@@ -5,3 +5,7 @@
 
 # Python bytecode the checks write.
 __pycache__/
+lan/
+cloud/
+.cache/
+/notes
