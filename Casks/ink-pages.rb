@@ -13,6 +13,8 @@ cask "ink-pages" do
     strategy :github_releases
   end
 
+  deprecate! date: "2026-12-23", because: "is retired: this last beta stays, and a web version is in development"
+
   depends_on macos: :tahoe
 
   app "Ink Pages.app"
