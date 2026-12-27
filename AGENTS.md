@@ -20,6 +20,7 @@
 - Gate: `make check`
 - Push policy: automatic. Push each validated commit to `origin/main` right away, as in the owner's other repositories (assumed on 2026-11-26 while the owner was away; no policy was recorded before). A push changes what every user installs, so never push a cask whose `url` and `sha256` were not checked against the published release. Never force-push. A cloud session pushes `main` too, only for a `runs: cloud` issue whose gates all ran there (owner, 2026-11-27). Cloud setup command: `bash scripts/cloud-setup.sh`.
 - Cloud hand-off: on (owner, 2026-11-28): a cloud session also delivers the `[cloud]` Tasks of a split issue, on `cloud/<issue>` when it cannot push `main`.
+- Rule questions: on
 - Product versioning: none. The tap has no version of its own; each cask's `version` follows its app's published release.
 - Merge policy: merge commits only; never squash or rebase
 - Commit subject: a commit made for an issue ends with `(#<issue number>)`, never the pull request's.
@@ -127,8 +128,7 @@ Long-running work follows the `bench-project-standards` skill's `references/long
 - Update the smallest canonical documentation section when a durable contract changes; never create empty documentation.
 - A divergence answer goes in the newer issue's Clarify. A decision that changes a durable rule rewrites the document that owns it, which keeps only the current rule with a short `#N` link, and adds one row to the `## Decision index` of `docs/decisions.md`, the only home of decision history. An ADR is the owning document only for architecture. No issue, wiki page or long-lived comment serves as a decision register.
 - Each limit the owner sets is one row of the product definition's `## Limits the owner set`, in the same commit; a relaxed limit keeps its row as «replaced» ([martonpaulo/skill-deck#738](https://github.com/martonpaulo/skill-deck/issues/738)).
-- README: the recorded `Display name` is the H1. Links to the live project are allowed. The rest
-  follows the `bench-project-standards` skill's `references/public-surface-style.md`.
+- README: the recorded `Display name` is the H1. Links to the live project are allowed. The rest follows the `bench-project-standards` skill's `references/public-surface-style.md`.
 - Every fenced code block you create or materially edit has an explicit language identifier.
 - Never mark an API, a flag or a behaviour `implemented` without running it. Fix or drop a broken script; never ship it documented as working.
 - Every issue or pull request reference in Markdown prose is a link to the issue's URL; code,
